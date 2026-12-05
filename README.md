@@ -5,7 +5,7 @@ After recently finishing my introductory machine learning course at university. 
 This model uses the MNIST digit images and outputs which digit (0-9) it 'reads' the image to be. We use a convolutional neural network. The model's architecture is
 adapted from a notebook (`digit-mnist.ipynb`) by Vinay Uniyal([@Vinay10100](https://github.com/Vinay10100))
 
-Notebooks contains the raw code that I wrote when first learning how to build the mode, includes manual functions such as softmax and cross_entropy as I believed making these functions manually first would further my understanding of how they work. 
+Notebooks contains the raw code that I wrote when first learning how to build the model, includes manual functions such as softmax and cross_entropy as I believed making these functions manually first would further my understanding of how they work. 
 
 We also included a validation set, as the original project only splits the data into training and test, but the test data was used in deciding when to stop training so it is an optimistic estimate to the model's performance on new data. 
 
