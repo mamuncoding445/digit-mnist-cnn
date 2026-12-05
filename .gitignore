@@ -1,7 +1,5 @@
 saved-model.h5
 saved-model.keras
-history.csv
-
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
