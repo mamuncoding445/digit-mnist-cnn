@@ -11,5 +11,4 @@ We also included a validation set, as the original project only splits the data 
 
 A diagram was also included of the model's architecture for clarity for both myself and the user.
 
-Results
 We found the model to have a test accuracy of 98.44%, taking 11 Epochs to train on. The most common mistakes the model would make are mistaking 7's for 9's and 2's for 7's.
