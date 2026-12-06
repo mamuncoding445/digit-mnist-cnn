@@ -1,6 +1,6 @@
 import tensorflow as tf 
 
-# Now we are interested in actually the model 
+# Now we are interested in actually building the model 
 
 def build_model():
     # Input after preprocessing
